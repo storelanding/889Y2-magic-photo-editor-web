@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Magic Editor">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset=".45" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#C026D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#g)"/>
+  <path d="M232 112c10 58 32 80 90 90-58 10-80 32-90 90-10-58-32-80-90-90 58-10 80-32 90-90z" fill="#fff"/>
+  <path d="M352 262c6 34 19 47 53 53-34 6-47 19-53 53-6-34-19-47-53-53 34-6 47-19 53-53z" fill="#fff" opacity=".92"/>
+  <path d="M168 318c4 22 12 30 34 34-22 4-30 12-34 34-4-22-12-30-34-34 22-4 30-12 34-34z" fill="#fff" opacity=".8"/>
+  <rect x="236" y="330" width="34" height="96" rx="17" transform="rotate(-45 253 378)" fill="#fff" opacity=".35"/>
+</svg>
